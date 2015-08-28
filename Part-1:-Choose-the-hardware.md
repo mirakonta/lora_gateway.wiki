@@ -1,0 +1,1 @@
+Part 1: Choose the hardware
