@@ -1,4 +1,4 @@
-With this tutorial anybody can make one complete LoRa gateway with about 200€ in parts.
+With this tutorial anybody can make one complete LoRa gateway with about 200€ in parts. This project is not intended for a design and manufacture of a comercial gateway in big quantities.
 
 A LoRa gateway runs around SX1301. This chip is not for sale in single unit quantities, and sell to qualified customers only. The only way is to buy an already made gateway board.
 
@@ -6,5 +6,13 @@ There are three boards in the market:
 * Semtech LoRa IOT starter kit, sell to qualified customers only.
 * IMST iC880A, about 270€.
 ![IMST iC880A](http://www.elektroniknet.de/uploads/media_uploads/images/1423131419-29-4a-301imstde2015-01.jpg)
-* Multitech mCard LoRa, about 156€.![mCard LoRa](http://media.digikey.com/Photos/Multi-Tech%20Photos/MTAC-LORA-915.jpg)
+* Multitech mCard-LoRa, about 156€.![mCard LoRa](http://media.digikey.com/Photos/Multi-Tech%20Photos/MTAC-LORA-915.jpg)
 
+So, just the mCard fits to the budget, as the rest of the hardware needed is far cheaper.
+
+mCard-LoRa is an add-on board intended for the Multitech MultiConnect Conduit router. No documentation is provided with this Mini-PCIe card because it is plug'n'play. But if we want to use it in different hardware we should reverse engineer it.
+
+The rest of the hardware needed for a complete LoRa gateway is a embedded Linux Host like a Raspberry-Pi, 25€:
+![](https://cdn.sparkfun.com//assets/parts/7/4/9/7/11546-04.jpg) 
+and a [USB to Mini-PCIe](http://www.ebay.com/itm/400714168619) converter, 6€:
+![](http://i.ebayimg.com/00/s/MTAwMFgxMDAw/z/-1kAAOSw9N1VkTH4/$_57.JPG)
