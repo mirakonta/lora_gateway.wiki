@@ -13,10 +13,12 @@ So, just the mCard fits to the budget, as the rest of the hardware needed is far
 
 mCard-LoRa is an add-on board intended for the Multitech MultiConnect Conduit router. No documentation is provided with this Mini-PCIe card because it is plug'n'play. But if we want to use it in different hardware we should reverse engineer it.
 
-The rest of the hardware needed for a complete LoRa gateway is a embedded Linux Host like a Raspberry-Pi, 25€:
+The rest of the hardware needed for a complete LoRa gateway is an embedded Linux Host like a Raspberry-Pi, 25€:
 ![](https://cdn.sparkfun.com//assets/parts/7/4/9/7/11546-04.jpg) 
 
 and a [USB to Mini-PCIe](http://www.ebay.com/itm/400714168619) converter, 6€:
 ![](http://i.ebayimg.com/00/s/MTAwMFgxMDAw/z/-1kAAOSw9N1VkTH4/$_57.JPG)
+
+There is still budget for power adaptor, cables and antenna.
 
 In [Part 2](https://github.com/mirakonta/lora_gateway/wiki/Part-2:-Hardware-modifications) we will investigate the mCard an the hardware modifications needed.
