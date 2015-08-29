@@ -1,4 +1,4 @@
-With this tutorial anybody can make one complete LoRa gateway with about 200€ in parts. This project is not intended for a design and manufacture of a comercial gateway in big quantities.
+With this tutorial anybody can make a complete LoRa gateway with about 200€ in parts. This project is not intended for a design and manufacture of a comercial gateway in big quantities.
 
 A LoRa gateway runs around SX1301. This chip is not for sale in single unit quantities, and sell to qualified customers only. The only way is to buy an already made gateway board.
 
