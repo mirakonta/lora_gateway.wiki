@@ -4,9 +4,10 @@ A LoRa gateway runs around SX1301. This chip is not for sale in single unit quan
 
 There are three boards in the market:
 * Semtech LoRa IOT starter kit, sell to qualified customers only.
-* IMST iC880A, about 270€.
+* IMST iC880A, about 270€:
 ![IMST iC880A](http://www.elektroniknet.de/uploads/media_uploads/images/1423131419-29-4a-301imstde2015-01.jpg)
-* Multitech mCard-LoRa, about 156€.![mCard LoRa](http://media.digikey.com/Photos/Multi-Tech%20Photos/MTAC-LORA-915.jpg)
+* Multitech mCard-LoRa, about 156€:
+![mCard LoRa](http://media.digikey.com/Photos/Multi-Tech%20Photos/MTAC-LORA-915.jpg)
 
 So, just the mCard fits to the budget, as the rest of the hardware needed is far cheaper.
 
@@ -14,5 +15,8 @@ mCard-LoRa is an add-on board intended for the Multitech MultiConnect Conduit ro
 
 The rest of the hardware needed for a complete LoRa gateway is a embedded Linux Host like a Raspberry-Pi, 25€:
 ![](https://cdn.sparkfun.com//assets/parts/7/4/9/7/11546-04.jpg) 
+
 and a [USB to Mini-PCIe](http://www.ebay.com/itm/400714168619) converter, 6€:
 ![](http://i.ebayimg.com/00/s/MTAwMFgxMDAw/z/-1kAAOSw9N1VkTH4/$_57.JPG)
+
+In [Part 2](https://github.com/mirakonta/lora_gateway/wiki/Part-2:-Hardware-modifications) we will investigate the mCard an the hardware modifications needed.
