@@ -35,6 +35,8 @@ Now we can continue with the LoRa gateway: download the sources and compile them
     cd ~/lora/exec
 
 
+Finally we can execute the LoRa gateway:
+    sudo ./basic_pkt_fwd
 
 
 This tutorial is made using these links:  
