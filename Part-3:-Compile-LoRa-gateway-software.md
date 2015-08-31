@@ -1,8 +1,8 @@
-[Raspberry-Pi](https://www.raspberrypi.org/) is powerful enough and [Raspbian](https://www.raspbian.org/FrontPage) image comes with gcc and git. We are going to compile from inside Raspberry-Pi, we need not cross-compile in a desktop PC and then upload the binaries to Raspberry-Pi.
+[Raspberry-Pi](https://www.raspberrypi.org/) is powerful enough and [Raspbian](https://www.raspbian.org/FrontPage) image comes with gcc, git... We are going to compile from inside Raspberry-Pi, we need not cross-compile in a desktop PC and then upload the binaries to Raspberry-Pi.
 
-Open a console or SSH session, default username is "pi" and password is "raspberry".
+Open a console or SSH session, default username is "pi" and password "raspberry".
 
-First of all we need the FTDI driver (libmpsse.so). Don't try to find it in internet because it is plataform dependent. It is better to compile it from sources. Once finished libmpsse.so should be compiled and be copied in /usr/lib:
+First of all we need the FTDI driver (libmpsse.so). Don't try to find it in internet because it is platform dependent. It is better to compile it from sources. Once finished libmpsse.so should be compiled and copied to /usr/lib:
 
     sudo apt-get install libftdi-dev
     cd ~
@@ -13,13 +13,13 @@ First of all we need the FTDI driver (libmpsse.so). Don't try to find it in inte
     make
     sudo make install
     cd /etc/udev/rules.d
-    wget https://raw.githubusercontent.com/mirakonta/lora_gateway/master/libloragw/99-libftdi.rules
+    sudo wget https://raw.githubusercontent.com/mirakonta/lora_gateway/master/libloragw/99-libftdi.rules
     sudo udevadm control --reload-rules
     sudo udevadm trigger
     sudo adduser pi plugdev
 
 
-Now we can continue with the LoRa gateway: download the sources and compile them. Once finished basic_pkt_fwd chuld be compiled and copied in ~/lora/exec/:
+Now we can continue with the LoRa gateway: download the sources and compile them. Once finished basic_pkt_fwd should be compiled and copied in ~/lora/exec/:
 
     mkdir ~/lora
     cd ~/lora
