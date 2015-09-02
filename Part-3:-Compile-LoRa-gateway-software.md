@@ -4,8 +4,7 @@ Open a console or SSH session, default username is "pi" and password "raspberry"
 
 First of all we need the FTDI driver (libmpsse.so). Don't try to find it in internet because it is platform dependent. It is better to compile it from sources. Once finished libmpsse.so should be compiled and copied to /usr/lib:
 
-    sudo apt-get install libftdi-dev
-    
+    sudo apt-get install libftdi-dev --assume-yes
     cd ~
     wget http://libmpsse.googlecode.com/files/libmpsse-1.3.tar.gz
     tar zxvf libmpsse-1.3.tar.gz
