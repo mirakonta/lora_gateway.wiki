@@ -1,6 +1,6 @@
 The mCard-LoRa is a Mini-PCIe form factor card. Contains the common design of one SX1301 baseband and two SX1257 I/Q transceivers (1 TX and 2 RX) in a really small board.
 
-![](http://img.scoop.it/Yx5pFla1nikugI6sew2u2Tl72eJkfbmt4t8yenImKBVvK0kTmF0xjctABnaLJIm9)
+![](https://www.dropbox.com/s/d5sahe3o0m3gcyn/mcard1.bmp.jpg?dl=1)
 
 The RF chain, highlighted in blue, has a balun, SAW filter, PA, filter and switch in the TX path and a SAW filter, LNA and SAW filter in the RX path. In the other layer there is a FTDI SPI to USB converter and some LDOs.
  
