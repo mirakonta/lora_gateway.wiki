@@ -19,7 +19,7 @@ First of all we need the FTDI driver (libmpsse.so). Don't try to find it in inte
     sudo adduser pi plugdev
 
 
-Now we can continue with the LoRa gateway: download the sources and compile them. Once finished basic_pkt_fwd should be compiled and copied in ~/lora/exec/:
+Now we can continue with the LoRa gateway: download the sources and compile them. Once finished basic_pkt_fwd should be compiled and copied in ~/lora/exec:
 
     mkdir ~/lora
     cd ~/lora
