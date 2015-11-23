@@ -36,4 +36,4 @@ Now SX1301 seems working but failed to read some registers. It is because SX1301
 
 Finally all is running !!
 
-Note: MultiTech released publicly the [GIT repository](http://git.multitech.net/cgi-bin/cgit.cgi/lora_gateway.git/commit/?h=1.7.0-mts) with the same changes.
+Note: After writing this tutorial, MultiTech released publicly the [GIT repository](http://git.multitech.net/cgi-bin/cgit.cgi/lora_gateway.git/commit/?h=1.7.0-mts) with the same changes.
