@@ -4,12 +4,20 @@ A LoRa gateway runs around SX1301. This chip is not for sale in single unit quan
 
 There are three boards in the market:
 * Semtech LoRa IOT starter kit, sell to qualified customers only:
+
 ![](https://www.dropbox.com/s/yoe93aj3fz5t8at/iot868stk.png?dl=1)
+
 * IMST iC880A, about 189€:
 
 ![IMST iC880A](http://www.elektroniknet.de/uploads/media_uploads/images/1423131419-29-4a-301imstde2015-01.jpg)
+
 * Multitech mCard-LoRa, about 156€:
+
 ![mCard LoRa](http://media.digikey.com/Photos/Multi-Tech%20Photos/MTAC-LORA-915.jpg)
+
+* Link Labs LoRaWAN Raspberry Pi Gateway Board, 225$:
+
+![](http://cdn.shopify.com/s/files/1/0714/7123/products/IMG_5207_copy.jpg?v=1453238882)
 
 So, just the mCard fits to the budget, as the rest of the hardware needed is far cheaper.
 
