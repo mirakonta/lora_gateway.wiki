@@ -21,6 +21,6 @@ The rest of the hardware needed for a complete LoRa gateway is an embedded Linux
 and a [USB to Mini-PCIe](http://www.ebay.com/itm/201503323017) converter, 5€:
 ![](http://i.ebayimg.com/00/s/MTAwMFgxMDAw/z/-1kAAOSw9N1VkTH4/$_57.JPG)
 
-There is still budget for power adaptor, cables and antenna.
+There is still budget for power adapter, cables and antenna.
 
 In [Part 2](https://github.com/mirakonta/lora_gateway/wiki/Part-2:-Hardware-modifications) we will investigate the mCard an the hardware modifications needed.
