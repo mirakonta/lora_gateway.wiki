@@ -19,6 +19,10 @@ There are three boards in the market:
 
 ![](http://cdn.shopify.com/s/files/1/0714/7123/products/IMG_5207_copy.jpg?v=1453238882)
 
+* Cisco LoRa card, sold with Cisco IR900 router only:
+
+![](https://www.dropbox.com/s/4eknqlxa31t1m01/lora_card.jpg?dl=1)
+
 So, just the mCard fits to the budget, as the rest of the hardware needed is far cheaper.
 
 mCard-LoRa is an add-on board intended for the Multitech MultiConnect Conduit router. No documentation is provided with this Mini-PCIe card because it is plug'n'play. But if we want to use it in different hardware we should reverse engineer it.
