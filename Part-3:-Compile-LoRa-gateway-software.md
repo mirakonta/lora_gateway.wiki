@@ -2,10 +2,10 @@
 
 Open a console or SSH session, default username is "pi" and password "raspberry".
 
-First of all we need the FTDI driver (libmpsse.so). Don't try to find it in internet because it is platform dependent. It is better to compile it from sources. Once finished libmpsse.so should be compiled and copied to /usr/lib:
+First of all we need the FTDI driver (libmpsse.so). Don't try to find it in internet because it is platform dependent. It is better to compile it from sources:
 
     sudo apt-get update
-    sudo apt-get install git
+    sudo apt-get install git --assume-yes
     sudo apt-get install libftdi-dev --assume-yes
     cd ~
     wget http://libmpsse.googlecode.com/files/libmpsse-1.3.tar.gz
@@ -19,6 +19,7 @@ First of all we need the FTDI driver (libmpsse.so). Don't try to find it in inte
     sudo udevadm control --reload-rules
     sudo udevadm trigger
     sudo adduser pi plugdev
+    cd ~
 
 
 Now we can continue with the LoRa gateway: download the sources and compile them. Once finished basic_pkt_fwd should be compiled and copied in ~/lora/exec:
