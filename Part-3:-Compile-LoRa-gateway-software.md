@@ -8,7 +8,7 @@ First of all we need the FTDI driver (libmpsse.so). Don't try to find it in inte
     sudo apt-get install git --assume-yes
     sudo apt-get install libftdi-dev --assume-yes
     cd ~
-    wget http://libmpsse.googlecode.com/files/libmpsse-1.3.tar.gz
+    wget https://storage.googleapis.com/google-code-archive-downloads/v2/code.google.com/libmpsse/libmpsse-1.3.tar.gz
     tar zxvf libmpsse-1.3.tar.gz
     cd libmpsse-1.3/src
     ./configure --prefix=/usr --disable-python
