@@ -34,17 +34,18 @@ Now we can continue with the LoRa gateway: download the sources and compile them
     cd ~/lora/packet_forwarder
     make clean all
     cp ~/lora/packet_forwarder/basic_pkt_fwd/basic_pkt_fwd ~/lora/exec/
-    cp ~/lora/packet_forwarder/basic_pkt_fwd/*.json ~/lora/exec/
+    cp ~/lora/packet_forwarder/gps_pkt_fwd/gps_pkt_fwd ~/lora/exec/
+    cp ~/lora/packet_forwarder/gps_pkt_fwd/global_conf.json ~/lora/exec/
     cd ~/lora/exec
 
 
 Finally we can execute the LoRa gateway:
 
-    sudo ./basic_pkt_fwd
+    sudo ./gps_pkt_fwd
 
 
 
-This tutorial is made using these links:  
+This tutorial was made using these links:  
 [https://github.com/Lora-net/lora_gateway/blob/v3.1.0/libloragw/install_ftdi.txt](https://github.com/Lora-net/lora_gateway/blob/v3.1.0/libloragw/install_ftdi.txt)  
 [https://github.com/Lora-net/packet_forwarder/wiki/Use-with-Raspberry-Pi](https://github.com/Lora-net/packet_forwarder/wiki/Use-with-Raspberry-Pi)  
 
