@@ -10,7 +10,7 @@ Semtech provides a Network Server hosted for free (but it will be deprecated), y
 
 `"serv_port_down": 1680`
 
-Semtech also provides this server as compiled software or as source code (but it is not open) and even as a Raspberry-Pi [image](http://semtechlorakit.blogspot.com.es/) you can run in the same Raspberry-Pi used as gateway.
+Semtech also provides this server as compiled software or as source code (but it is not open) and even as a Raspberry-Pi [image](http://semtechlorakit.blogspot.com/) you can run in the same Raspberry-Pi used as gateway.
 
 ## [LORIOT.io](https://loriot.io/)
 
@@ -22,7 +22,7 @@ Loriot is my recommended server, there is a free community account to test it. Y
 
 `"serv_port_down": 1780`
 
-Loriot also provide specific software for the gateway with added features. Just try it and see.
+Loriot also provide specific software for the gateway with added features. Just [try it and see](https://eu1.loriot.io/home/login.html).
 
 ## [The Things Network](https://console.thethingsnetwork.org/)
 
