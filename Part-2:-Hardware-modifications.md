@@ -11,8 +11,8 @@ The three LP38502SD-ADJ LDOs used for the analog part are adjusted to 3.3v outpu
 
 ![](https://www.dropbox.com/s/jdfdqiz8iqxw0wk/IMG_3002%20%281%29.JPG?dl=1)
 
-And that's all! No more hardware modifications are needed. I recommend you to use a **good quality USB power supply**. Raspberry-Pi 2 has USB current limiter that could prevent the concentrator to start up correctly, can be increased adding `max_usb_current=1` to file **/boot/config.txt**
+And that's all! No more hardware modifications are needed. I recommend you to use a **good quality** USB power supply. Raspberry-Pi 2 has USB current limiter that could prevent the concentrator to start up correctly, can be increased adding `max_usb_current=1` to file **/boot/config.txt**
 
-There are new MTAC-LORA2 boards that are compatible as well. But MTAC-LORA-H avd MTAC-LORA-SPI are not compatible, I will investigate them when I get such boards.
+There are new MTAC-LORA2 boards that are compatible as well. But new MTAC-LORA-H and MTAC-LORA-SPI are not compatible, I will investigate them when I get such boards.
 
 Internal photo taken from [https://fccid.io/AU792U13A16856](https://fccid.io/AU792U13A16856)
