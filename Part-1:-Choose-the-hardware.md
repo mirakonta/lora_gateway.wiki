@@ -30,7 +30,7 @@ mCard-LoRa is an add-on board intended for the Multitech MultiConnect Conduit ro
 The rest of the hardware needed for a complete LoRa gateway is an embedded Linux Host like a Raspberry-Pi, 25€:
 ![](https://cdn.sparkfun.com//assets/parts/7/4/9/7/11546-04.jpg) 
 
-and a [USB to Mini-PCIe](http://www.ebay.com/itm/201503323017) converter, 5€:
+and a [USB to Mini-PCIe](https://www.aliexpress.com/item/Mini-PCIe-To-USB-Adapter-for-3G-4G-WWAN-and-WiFi-USB-Type-Card-Mini-PCI/32791282970.html?ws_ab_test=searchweb0_0,searchweb201602_3_10152_10065_10151_10068_10136_10137_10060_10138_10155_10062_10156_10154_10056_10055_10054_10059_10099_10103_10102_10096_10148_10147_10109_10052_10053_10142_10107_10050_10143_10051_10084_10083_10119_10080_10082_10081_10110_10111_10176_10112_10113_10114_10037_10032_10078_10079_10077_10073_10070_10123_10120_10124-10120,searchweb201603_9,afswitch_1_afChannel,ppcSwitch_3&btsid=8f9edf4b-ef0b-41f2-a95c-dd76bd03a8d4&algo_expid=7ecb555c-f1ff-48c1-8de1-809a5c8cf5c9-2&algo_pvid=7ecb555c-f1ff-48c1-8de1-809a5c8cf5c9) converter, 5€:
 ![](http://i.ebayimg.com/00/s/MTAwMFgxMDAw/z/-1kAAOSw9N1VkTH4/$_57.JPG)
 
 There is still budget for power adapter, cables and antenna.
