@@ -35,4 +35,6 @@ and a [USB to Mini-PCIe](https://www.aliexpress.com/item/Mini-PCIe-To-USB-Adapte
 
 There is still budget for power adapter, cables and antenna.
 
+Recently there are cheaper options like the [IMST iC880A-SPI](http://shop.imst.de/wireless-modules/lora-products/8/ic880a-spi-lorawan-concentrator-868-mhz?c=7) lowered to €119 or the [RAK Wireless RAK831](https://www.aliexpress.com/item/RAK831-LoRa-LoRaWAN-Gateway-Module-433-868-915MHz-base-on-SX1301-Wireless-Spread-Spectrum-Transmission-range/32832894046.html?ws_ab_test=searchweb0_0,searchweb201602_3_10152_10065_10151_10344_10068_10345_10342_10547_10343_10340_10341_10548_10542_10541_10562_10084_10083_10307_10301_10303_10539_10312_10059_10313_10314_10184_10534_10533_100031_10604_10603_10103_10594_10557_10596_10595_10142_10107,searchweb201603_14,ppcSwitch_5&algo_expid=00015a83-a915-4e73-bec0-d5abf772c2e4-0&algo_pvid=00015a83-a915-4e73-bec0-d5abf772c2e4&rmStoreLevelAB=5) for $120
+
 In [Part 2](https://github.com/mirakonta/lora_gateway/wiki/Part-2:-Hardware-modifications) we will investigate the mCard an the hardware modifications needed.
