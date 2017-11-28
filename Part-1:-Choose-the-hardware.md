@@ -21,7 +21,7 @@ There are three boards in the market:
 
 * Cisco LoRa card, sold with Cisco IR900 router only:
 
-![](https://www.dropbox.com/s/4eknqlxa31t1m01/lora_card.jpg?dl=1)
+![](https://github.com/mirakonta/lora_gateway/blob/master/lora_card.jpg)
 
 So, just the mCard fits to the budget, as the rest of the hardware needed is far cheaper.
 
