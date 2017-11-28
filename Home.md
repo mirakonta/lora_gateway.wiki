@@ -8,4 +8,5 @@ This tutorial explains the steps to make an inexpensive LoRa gateway and how I m
 ## [Part 2: Hardware modifications](https://github.com/mirakonta/lora_gateway/wiki/Part-2:-Hardware-modifications)
 ## [Part 3: Compile LoRa gateway software](https://github.com/mirakonta/lora_gateway/wiki/Part-3:-Compile-LoRa-gateway-software)
 ## [Part 4: Software modifications](https://github.com/mirakonta/lora_gateway/wiki/Part-4:-Software-modifications)
+## [Part 5: LoRaWAN Network Server](https://github.com/mirakonta/lora_gateway/wiki/Part-5:-LoRaWAN-Network-Server)
 
