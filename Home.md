@@ -2,7 +2,7 @@
 
 This tutorial explains the steps to make an inexpensive LoRa gateway and how I managed to run it. Then I show a complete scenario with nodes, gateways and cloud all together. Finally I will explore the possibility to manufacture a cheaper one.
 
-![](https://www.dropbox.com/s/rigk10yo7zih6ph/IMG_3002.JPG?dl=1)
+![](https://www.dropbox.com/s/d5sahe3o0m3gcyn/mcard1.bmp.jpg?dl=1)
 
 ## [Part 1: Choose the hardware](https://github.com/mirakonta/lora_gateway/wiki/Part-1:-Choose-the-hardware)
 ## [Part 2: Hardware modifications](https://github.com/mirakonta/lora_gateway/wiki/Part-2:-Hardware-modifications)
