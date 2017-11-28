@@ -5,7 +5,7 @@ A LoRa gateway runs around SX1301. This chip is not for sale in single unit quan
 There are three boards in the market:
 * Semtech LoRa IOT starter kit, sell to qualified customers only:
 
-![a](https://www.dropbox.com/s/yoe93aj3fz5t8at/iot868stk.png?dl=1)
+![](https://github.com/mirakonta/lora_gateway/blob/master/iot868stk.png)
 
 * IMST iC880A, about 189€:
 
